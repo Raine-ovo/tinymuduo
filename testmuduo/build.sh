@@ -1,0 +1,1 @@
+g++ muduo_server.cpp -o muduo_server -std=c++20 -lmuduo_net -lmuduo_base -lpthread
